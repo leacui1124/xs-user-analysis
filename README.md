@@ -31,7 +31,11 @@
 
 ## 安装
 
-### 方式 1：git clone（推荐）
+### 方式 1：下载到AI代理（Open Claw/Claude Code）（推荐）
+
+阅读https://github.com/leacui1124/xs-user-analysis并安装xs-user-analysis
+
+### 方式 2：git clone
 
 ```bash
 git clone https://github.com/leacui1124/xs-user-analysis.git
@@ -39,7 +43,7 @@ mkdir -p ~/.workbuddy/skills
 cp -r xs-user-analysis ~/.workbuddy/skills/xs-user-analysis
 ```
 
-### 方式 2：下载 ZIP
+### 方式 3：下载 ZIP
 
 1. 打开 https://github.com/leacui1124/xs-user-analysis ，点击 **Code → Download ZIP**
 2. 解压得到 `xs-user-analysis` 文件夹
